@@ -56,6 +56,9 @@ Content and screenshot assets are adapted from `Fenris159/SrvSurvey`'s
 `njthomson` is credited on the homepage and Terms of Service. Game imagery belongs
 to the respective rights holders. The application license remains GNU GPL v3.
 
+The Commander overview and application theme previews were refreshed from
+screenshots supplied on November 30, 2026.
+
 The app site has no analytics scripts, externally hosted fonts or login flow.
 It uses a responsive navigation menu, native expandable details, and a screenshot
 dialog with ordinary image links as the no-JavaScript fallback.
